@@ -1,5 +1,7 @@
 # Intune staging category
 
+> Part of **[Autopilot V2: from box to desk](https://github.com/AdytaNL/autopilot-v2)**, a chain of five small parts that takes a new Windows laptop from the box to the desk.
+
 **During Windows Autopilot device preparation, the device gets the Intune device category
 `Staging`. Apps that can wait have an assignment filter in Exclude mode on that category. At the
 end of the deployment the category is cleared, and Intune delivers the apps that were waiting.**
